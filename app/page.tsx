@@ -49,7 +49,7 @@ Lütfen istediğiniz dilde devam edin.
         setLoading(true);
 
         try {
-            const res = await fetch("https://localhost:7185/api/chat", {
+            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/chat`, {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ message: userText }),
