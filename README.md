@@ -50,12 +50,7 @@ Main goals:
 ---
 
 ## 📸 Screenshots
-
-<!-- Screenshots buraya eklenecek -->
-<!-- Ornek kullanim:
-<img width="1878" alt="Screenshot1" src="URL_BURAYA" />
-<img width="375" alt="Mobile" src="URL_BURAYA" />
--->
+<img width="1878" height="923" alt="screencapture-emir-portfolio-frontend-vercel-app-2026-03-07-17_56_25" src="https://github.com/user-attachments/assets/c336d99c-5a92-4c66-ae45-75c328d24a53" />
 
 ---
 
