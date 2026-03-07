@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 Emir AI Portfolio – Frontend
 
-## Getting Started
+Emir AI is a modern AI-powered portfolio chat interface built with Next.js.
+Visitors can interact with an AI assistant to learn about Muhammet Emir Yilmaz's projects, technical skills, education and professional background — all through a real-time conversational UI.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Real-time AI chat with typing animation (character-by-character)
+- Developer profile card with skills, contact info and social links (desktop)
+- Fully mobile-responsive — full-screen chat on mobile devices
+- Animated gradient background with glassmorphism design
+- Auto-scrolling message feed
+- Multi-language support (Turkish, English, German)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📱 Mobile Optimization
 
-## Learn More
+The application is fully optimized for mobile devices:
+- Profile sidebar is hidden on mobile — only the chat is displayed
+- Full-screen chat layout using `100dvh` for proper viewport handling
+- No page-level scrolling — only the chat area scrolls
+- Keyboard-aware layout — input stays near the keyboard when typing
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🧰 Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Next.js 16
+- React 19
+- TypeScript 5
+- Tailwind CSS 4
+- Lucide React (icons)
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎯 Project Purpose
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project serves as the frontend for an interactive AI portfolio website.
+Instead of a traditional static portfolio, visitors engage with a conversational AI assistant that can answer questions about the developer in real time.
+
+Main goals:
+- Building a modern, responsive chat UI with Next.js and React
+- Tailwind CSS for utility-first styling
+- Mobile-first responsive design
+- Real-time API integration with typing animation effects
+
+---
+
+## 📸 Screenshots
+
+<!-- Screenshots buraya eklenecek -->
+<!-- Ornek kullanim:
+<img width="1878" alt="Screenshot1" src="URL_BURAYA" />
+<img width="375" alt="Mobile" src="URL_BURAYA" />
+-->
+
+---
+
+## 👤 Developer
+
+Muhammet Emir Yilmaz
+Full Stack Developer
+
+LinkedIn: https://www.linkedin.com/in/emir-y/
+GitHub: https://github.com/Emiryz-162
+Email: yz.emir@hotmail.com
